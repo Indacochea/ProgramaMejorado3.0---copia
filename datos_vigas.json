@@ -1,0 +1,426 @@
+[
+    {
+        "Magnitud":"CAPACIDAD DE VIGAS A FLEXI\u00d3N",
+        "Viga1":0.0,
+        "Viga2":0.0,
+        "Viga3":0.0,
+        "Viga4":0.0,
+        "Descripcion":"0"
+    },
+    {
+        "Magnitud":"fy (kg\/cm\u00b2)",
+        "Viga1":4200.0,
+        "Viga2":4200.0,
+        "Viga3":4200.0,
+        "Viga4":4200.0,
+        "Descripcion":"Resistencia a la fluencia del acero"
+    },
+    {
+        "Magnitud":"f'c (kg\/cm\u00b2)",
+        "Viga1":210.0,
+        "Viga2":210.0,
+        "Viga3":210.0,
+        "Viga4":210.0,
+        "Descripcion":"Resistencia a la compresi\u00f3n del concreto"
+    },
+    {
+        "Magnitud":"h (cm)",
+        "Viga1":50.0,
+        "Viga2":50.0,
+        "Viga3":50.0,
+        "Viga4":50.0,
+        "Descripcion":"Peralte de la viga"
+    },
+    {
+        "Magnitud":"b (cm)",
+        "Viga1":50.0,
+        "Viga2":35.0,
+        "Viga3":30.0,
+        "Viga4":30.0,
+        "Descripcion":"Ancho del alma de la viga"
+    },
+    {
+        "Magnitud":"rec+db\/2 (cm)",
+        "Viga1":6.0,
+        "Viga2":6.0,
+        "Viga3":6.0,
+        "Viga4":6.0,
+        "Descripcion":"Distancia de fibra extrema al centro de la varilla longitudinal"
+    },
+    {
+        "Magnitud":"QM6",
+        "Viga1":0.0,
+        "Viga2":0.0,
+        "Viga3":0.0,
+        "Viga4":0.0,
+        "Descripcion":"0"
+    },
+    {
+        "Magnitud":"QM8",
+        "Viga1":0.0,
+        "Viga2":0.0,
+        "Viga3":0.0,
+        "Viga4":0.0,
+        "Descripcion":"0"
+    },
+    {
+        "Magnitud":"QM12",
+        "Viga1":0.0,
+        "Viga2":0.0,
+        "Viga3":0.0,
+        "Viga4":0.0,
+        "Descripcion":"0"
+    },
+    {
+        "Magnitud":"Q#2",
+        "Viga1":0.0,
+        "Viga2":0.0,
+        "Viga3":0.0,
+        "Viga4":0.0,
+        "Descripcion":"0"
+    },
+    {
+        "Magnitud":"Q#3",
+        "Viga1":0.0,
+        "Viga2":0.0,
+        "Viga3":0.0,
+        "Viga4":0.0,
+        "Descripcion":"0"
+    },
+    {
+        "Magnitud":"Q#4",
+        "Viga1":0.0,
+        "Viga2":0.0,
+        "Viga3":0.0,
+        "Viga4":0.0,
+        "Descripcion":"0"
+    },
+    {
+        "Magnitud":"Q#5",
+        "Viga1":0.0,
+        "Viga2":0.0,
+        "Viga3":0.0,
+        "Viga4":0.0,
+        "Descripcion":"0"
+    },
+    {
+        "Magnitud":"Q#6",
+        "Viga1":1.0,
+        "Viga2":0.0,
+        "Viga3":0.0,
+        "Viga4":0.0,
+        "Descripcion":"0"
+    },
+    {
+        "Magnitud":"Q#8",
+        "Viga1":0.0,
+        "Viga2":3.0,
+        "Viga3":0.0,
+        "Viga4":0.0,
+        "Descripcion":"0"
+    },
+    {
+        "Magnitud":"As (cm\u00b2)",
+        "Viga1":2.84,
+        "Viga2":15.3,
+        "Viga3":0.0,
+        "Viga4":0.0,
+        "Descripcion":"\u00c1rea de acero"
+    },
+    {
+        "Magnitud":"d (cm)",
+        "Viga1":44.0,
+        "Viga2":44.0,
+        "Viga3":44.0,
+        "Viga4":44.0,
+        "Descripcion":"Peralte efectivo"
+    },
+    {
+        "Magnitud":"a (cm)",
+        "Viga1":1.336,
+        "Viga2":10.286,
+        "Viga3":0.0,
+        "Viga4":0.0,
+        "Descripcion":"Profundidad del bloque equivalente"
+    },
+    {
+        "Magnitud":"\u03c1",
+        "Viga1":0.001,
+        "Viga2":0.01,
+        "Viga3":0.0,
+        "Viga4":0.0,
+        "Descripcion":"Cuant\u00eda"
+    },
+    {
+        "Magnitud":"\u03c1b",
+        "Viga1":0.021,
+        "Viga2":0.021,
+        "Viga3":0.021,
+        "Viga4":0.021,
+        "Descripcion":"Cuant\u00eda balanceada"
+    },
+    {
+        "Magnitud":"0.75\u03c1b",
+        "Viga1":0.016,
+        "Viga2":0.016,
+        "Viga3":0.016,
+        "Viga4":0.016,
+        "Descripcion":"0"
+    },
+    {
+        "Magnitud":"As m\u00e1x (cm\u00b2)",
+        "Viga1":35.341,
+        "Viga2":24.739,
+        "Viga3":21.205,
+        "Viga4":21.205,
+        "Descripcion":"0"
+    },
+    {
+        "Magnitud":"0.5\u03c1b",
+        "Viga1":0.011,
+        "Viga2":0.011,
+        "Viga3":0.011,
+        "Viga4":0.011,
+        "Descripcion":"0"
+    },
+    {
+        "Magnitud":"As m\u00e1x (cm\u00b2)",
+        "Viga1":23.561,
+        "Viga2":16.492,
+        "Viga3":14.136,
+        "Viga4":14.136,
+        "Descripcion":"0"
+    },
+    {
+        "Magnitud":"\u03c1m\u00edn",
+        "Viga1":0.002,
+        "Viga2":0.002,
+        "Viga3":0.002,
+        "Viga4":0.002,
+        "Descripcion":"Cuant\u00eda m\u00ednima"
+    },
+    {
+        "Magnitud":"As m\u00edn (cm\u00b2)",
+        "Viga1":5.314,
+        "Viga2":3.719,
+        "Viga3":3.188,
+        "Viga4":3.188,
+        "Descripcion":"\u00c1rea de acero m\u00ednimo"
+    },
+    {
+        "Magnitud":"\u00d8Mn (tn-m)",
+        "Viga1":4.652,
+        "Viga2":22.473,
+        "Viga3":0.0,
+        "Viga4":0.0,
+        "Descripcion":"0"
+    },
+    {
+        "Magnitud":"0",
+        "Viga1":0.0,
+        "Viga2":0.0,
+        "Viga3":0.0,
+        "Viga4":0.0,
+        "Descripcion":"0"
+    },
+    {
+        "Magnitud":"Mn (tn-m)",
+        "Viga1":5.169,
+        "Viga2":24.97,
+        "Viga3":0.0,
+        "Viga4":0.0,
+        "Descripcion":"Momento Nominal"
+    },
+    {
+        "Magnitud":"0",
+        "Viga1":0.0,
+        "Viga2":0.0,
+        "Viga3":0.0,
+        "Viga4":0.0,
+        "Descripcion":"0"
+    },
+    {
+        "Magnitud":"CAPACIDAD DE VIGAS A CORTE",
+        "Viga1":0.0,
+        "Viga2":0.0,
+        "Viga3":0.0,
+        "Viga4":0.0,
+        "Descripcion":"0"
+    },
+    {
+        "Magnitud":"0",
+        "Viga1":0.0,
+        "Viga2":0.0,
+        "Viga3":0.0,
+        "Viga4":0.0,
+        "Descripcion":"0"
+    },
+    {
+        "Magnitud":"Muros Estructurales - Dual Tipo I",
+        "Viga1":0.0,
+        "Viga2":0.0,
+        "Viga3":0.0,
+        "Viga4":0.0,
+        "Descripcion":"0"
+    },
+    {
+        "Magnitud":"L (m)",
+        "Viga1":4.64,
+        "Viga2":0.0,
+        "Viga3":6.0,
+        "Viga4":0.0,
+        "Descripcion":"Luz libre"
+    },
+    {
+        "Magnitud":"Vp (tn)",
+        "Viga1":6.495,
+        "Viga2":0.0,
+        "Viga3":0.0,
+        "Viga4":0.0,
+        "Descripcion":"(Mnd+Mni\/L)"
+    },
+    {
+        "Magnitud":"Visos (tn)",
+        "Viga1":7.0,
+        "Viga2":0.0,
+        "Viga3":13.0,
+        "Viga4":0.0,
+        "Descripcion":"1.25(CM+CV)"
+    },
+    {
+        "Magnitud":"Vu (tn)",
+        "Viga1":13.495,
+        "Viga2":0.0,
+        "Viga3":13.0,
+        "Viga4":0.0,
+        "Descripcion":"0"
+    },
+    {
+        "Magnitud":"0",
+        "Viga1":0.0,
+        "Viga2":0.0,
+        "Viga3":0.0,
+        "Viga4":0.0,
+        "Descripcion":"0"
+    },
+    {
+        "Magnitud":"P\u00f3rticos - Dual Tipo II",
+        "Viga1":0.0,
+        "Viga2":0.0,
+        "Viga3":0.0,
+        "Viga4":0.0,
+        "Descripcion":"0"
+    },
+    {
+        "Magnitud":"L (m)",
+        "Viga1":5.0,
+        "Viga2":0.0,
+        "Viga3":6.0,
+        "Viga4":0.0,
+        "Descripcion":"Luz libre"
+    },
+    {
+        "Magnitud":"Vp (tn)",
+        "Viga1":7.535,
+        "Viga2":0.0,
+        "Viga3":0.0,
+        "Viga4":0.0,
+        "Descripcion":"1.25(Mnd+Mni\/L)"
+    },
+    {
+        "Magnitud":"Visos (tn)",
+        "Viga1":12.0,
+        "Viga2":0.0,
+        "Viga3":13.0,
+        "Viga4":0.0,
+        "Descripcion":"1.25(CM+CV)"
+    },
+    {
+        "Magnitud":"Vu (tn)",
+        "Viga1":19.535,
+        "Viga2":0.0,
+        "Viga3":13.0,
+        "Viga4":0.0,
+        "Descripcion":"0"
+    },
+    {
+        "Magnitud":"0",
+        "Viga1":0.0,
+        "Viga2":0.0,
+        "Viga3":0.0,
+        "Viga4":0.0,
+        "Descripcion":"0"
+    },
+    {
+        "Magnitud":"\u00d8Vc (tn)",
+        "Viga1":14.362,
+        "Viga2":10.054,
+        "Viga3":8.617,
+        "Viga4":8.617,
+        "Descripcion":"Resistencia a cortante proporcionado por el concreto"
+    },
+    {
+        "Magnitud":"\u00d8Vc\/2 (tn)",
+        "Viga1":7.181,
+        "Viga2":5.027,
+        "Viga3":4.309,
+        "Viga4":4.309,
+        "Descripcion":"0"
+    },
+    {
+        "Magnitud":"0",
+        "Viga1":0.0,
+        "Viga2":0.0,
+        "Viga3":0.0,
+        "Viga4":0.0,
+        "Descripcion":"0"
+    },
+    {
+        "Magnitud":"Av (cm\u00b2)",
+        "Viga1":1.42,
+        "Viga2":1.42,
+        "Viga3":1.42,
+        "Viga4":1.42,
+        "Descripcion":"\u00c1rea del refuerzo a corte"
+    },
+    {
+        "Magnitud":"S (cm)",
+        "Viga1":25.0,
+        "Viga2":10.0,
+        "Viga3":10.0,
+        "Viga4":10.0,
+        "Descripcion":"Espaciamiento del refuerzo a corte"
+    },
+    {
+        "Magnitud":"Vs (tn)",
+        "Viga1":10.497,
+        "Viga2":26.242,
+        "Viga3":26.242,
+        "Viga4":26.242,
+        "Descripcion":"Resistencia a cortante proporcionado por el acero"
+    },
+    {
+        "Magnitud":"Vs m\u00e1x (tn)",
+        "Viga1":66.95,
+        "Viga2":46.865,
+        "Viga3":40.17,
+        "Viga4":40.17,
+        "Descripcion":"Resistencia m\u00e1xima a cortante proporcionado por el acero"
+    },
+    {
+        "Magnitud":"Vn (tn)",
+        "Viga1":27.394,
+        "Viga2":38.069,
+        "Viga3":36.38,
+        "Viga4":36.38,
+        "Descripcion":"Cortante nominal"
+    },
+    {
+        "Magnitud":"\u00d8Vn (tn)",
+        "Viga1":23.285,
+        "Viga2":32.359,
+        "Viga3":30.923,
+        "Viga4":30.923,
+        "Descripcion":"0"
+    }
+]
